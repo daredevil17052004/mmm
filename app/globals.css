@@ -1,0 +1,270 @@
+/* src/styles/globals.css */
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Remove focus outlines globally from input fields */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Set default text color only for body, let Tailwind handle the rest */
+body {
+  color: rgb(var(--text-rgb));
+}
+
+/* Define your global color variables (RGB form for easier opacity control) */
+:root {
+  /* background (change this single variable to affect everywhere that uses bg-global) */
+  --bg-rgb: 0 0 0;
+  /* default black */
+
+  /* text color (change this single variable to affect everywhere that uses text-global) */
+  --text-rgb: 255 255 255;
+  /* default white */
+
+  /* Primaries (from your hex values converted to RGB) */
+  --primary-1-rgb: 204 59 59;
+  /* #CC3B3B */
+  --primary-2-rgb: 170 55 140;
+  /* #AA378C */
+  --primary-3-rgb: 101 173 224;
+  /* #65ADE0 */
+  
+}
+
+
+/* Optional: a named class to switch the theme at runtime */
+.theme-dark {
+  --bg-rgb: 18 18 20;
+  --text-rgb: 255 255 255;
+  --primary-1-rgb: 220 75 75;
+  --primary-2-rgb: 200 100 160;
+  --primary-3-rgb: 120 180 230;
+}
+
+/* a utility you can use if you want a global CSS background */
+.bg-global {
+  background-color: rgb(var(--bg-rgb));
+}
+
+/* a utility you can use if you want a global CSS text color */
+.text-global {
+  color: rgb(var(--text-rgb));
+}
+
+.animated-gradient-1 {
+  background:
+    radial-gradient(ellipse 50% 35% at 20% 100%, rgba(204, 59, 59, 0.4) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 40% at 50% 100%, rgba(170, 55, 140, 0.5) 0%, transparent 75%),
+    radial-gradient(ellipse 50% 35% at 80% 100%, rgba(101, 173, 224, 0.4) 0%, transparent 70%),
+    linear-gradient(to right, black 0%, transparent 30%),
+    linear-gradient(to left, black 0%, transparent 30%),
+    linear-gradient(to bottom, black 0%, black 50%, transparent 85%, black 100%);
+
+  /* Temporarily removed animation to test gradient visibility */
+  background-size: 200% 200%;
+  animation: gradientMove 3s ease-in-out infinite alternate;
+
+}
+
+
+
+@keyframes gradientMove {
+  from {
+    background-position: 50% 80%;
+    filter: blur(10px);
+    opacity: 0;
+  }
+
+  to {
+    background-position: 50% 50%;
+    filter: blur(0px);
+    opacity: 1;
+  }
+}
+
+/* Loader Styles */
+.loader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 0;
+}
+
+.loader-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 180px;
+  font-family: "Inter", sans-serif;
+  font-size: 1.1em;
+  font-weight: 300;
+  color: white;
+  border-radius: 50%;
+  background-color: transparent;
+  user-select: none;
+}
+
+.loader-circle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background-color: transparent;
+  animation: loader-combined 2.3s linear infinite;
+  z-index: 0;
+}
+
+@keyframes loader-combined {
+  0% {
+    transform: rotate(90deg);
+    box-shadow:
+      0 6px 12px 0 #CC3B3B inset,
+      0 12px 18px 0 #AA378C inset,
+      0 36px 36px 0 #65ADE0 inset,
+      0 0 3px 1.2px rgba(204, 59, 59, 0.35),
+      0 0 6px 1.8px rgba(170, 55, 140, 0.25);
+  }
+
+  25% {
+    transform: rotate(180deg);
+    box-shadow:
+      0 6px 12px 0 #AA378C inset,
+      0 12px 18px 0 #65ADE0 inset,
+      0 36px 36px 0 #CC3B3B inset,
+      0 0 6px 2.4px rgba(101, 173, 224, 0.35),
+      0 0 12px 3.6px rgba(204, 59, 59, 0.2),
+      0 0 18px 6px rgba(170, 55, 140, 0.15);
+  }
+
+  50% {
+    transform: rotate(270deg);
+    box-shadow:
+      0 6px 12px 0 #65ADE0 inset,
+      0 12px 6px 0 #CC3B3B inset,
+      0 24px 36px 0 #AA378C inset,
+      0 0 3px 1.2px rgba(204, 59, 59, 0.35),
+      0 0 6px 1.8px rgba(170, 55, 140, 0.25);
+  }
+
+  75% {
+    transform: rotate(360deg);
+    box-shadow:
+      0 6px 12px 0 #CC3B3B inset,
+      0 12px 18px 0 #65ADE0 inset,
+      0 36px 36px 0 #AA378C inset,
+      0 0 6px 2.4px rgba(101, 173, 224, 0.35),
+      0 0 12px 3.6px rgba(170, 55, 140, 0.25),
+      0 0 18px 6px rgba(204, 59, 59, 0.15);
+  }
+
+  100% {
+    transform: rotate(450deg);
+    box-shadow:
+      0 6px 12px 0 #AA378C inset,
+      0 12px 18px 0 #CC3B3B inset,
+      0 36px 36px 0 #65ADE0 inset,
+      0 0 3px 1.2px rgba(204, 59, 59, 0.35),
+      0 0 6px 1.8px rgba(101, 173, 224, 0.2);
+  }
+}
+
+.loader-letter {
+  display: inline-block;
+  opacity: 0.4;
+  transform: translateY(0);
+  animation: loader-letter-anim 2.4s infinite;
+  z-index: 1;
+  border-radius: 50ch;
+  border: none;
+  color: white;
+}
+
+@keyframes loader-letter-anim {
+
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: translateY(0);
+  }
+
+  20% {
+    opacity: 1;
+    text-shadow: rgba(255, 255, 255, 0.9) 0 0 6px;
+  }
+
+  40% {
+    opacity: 0.7;
+    transform: translateY(0);
+  }
+}
+
+/* Hide scrollbars but keep scrolling */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  overflow: hidden;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 1.4s infinite;
+}
+
+@theme inline {
+  --animate-shine: shine var(--duration) infinite linear;
+  @keyframes shine {
+  0% {
+    background-position: 0% 0%;
+    }
+  50% {
+    background-position: 100% 100%;
+    }
+  to {
+    background-position: 0% 0%;
+    }
+  }
+}
+
+@keyframes subtleGradientDrift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: subtleGradientDrift 8s ease-in-out infinite;
+}

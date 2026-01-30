@@ -1,0 +1,74 @@
+[
+  {
+    "key": "ruler",
+    "name": "Ruler",
+    "description": "Your brand represents leadership, authority, and stability, inspiring confidence through structure, control, and a clear vision.",
+    "image": "/archetypes/ruler.svg"
+  },
+  {
+    "key": "sage",
+    "name": "Sage",
+    "description": "Your brand is guided by wisdom, knowledge, and truth, helping people understand the world clearly and make informed decisions.",
+    "image": "/archetypes/sage.png"
+  },
+  {
+    "key": "everyman",
+    "name": "Everyman",
+    "description": "Your brand feels relatable, honest, and down-to-earth, building trust by making people feel understood and included.",
+    "image": "/archetypes/everyman.svg"
+  },
+  {
+    "key": "creator",
+    "name": "Creator",
+    "description": "Your brand is driven by imagination and self-expression, encouraging innovation, originality, and meaningful creation.",
+    "image": "/archetypes/creator.svg"
+  },
+  {
+    "key": "lover",
+    "name": "Lover",
+    "description": "Your brand is guided by passion, beauty, and emotional connection, creating deep relationships and sensory experiences.",
+    "image": "/archetypes/lover.svg"
+  },
+  {
+    "key": "magician",
+    "name": "Magician",
+    "description": "Your brand transforms ideas into reality, inspiring change and wonder by turning vision into powerful experiences.",
+    "image": "/archetypes/magician.png"
+  },
+  {
+    "key": "jester",
+    "name": "Jester",
+    "description": "Your brand brings joy, humor, and playfulness, helping people enjoy the moment and see life from a lighter perspective.",
+    "image": "/archetypes/jester.svg"
+  },
+  {
+    "key": "hero",
+    "name": "Hero",
+    "description": "Your brand motivates people to overcome challenges and achieve greatness through courage, determination, and action.",
+    "image": "/archetypes/hero.svg"
+  },
+  {
+    "key": "explorer",
+    "name": "Explorer",
+    "description": "Your brand values freedom, adventure, and discovery, inspiring people to push boundaries and explore new possibilities.",
+       "image": "/archetypes/explorer.svg"
+  },
+  {
+    "key": "caregiver",
+    "name": "Caregiver",
+    "description": "Your brand is nurturing and supportive, focused on protecting, helping, and genuinely caring for others.",
+    "image": "/archetypes/caregiver.svg"
+  },
+  {
+    "key": "innocent",
+    "name": "Innocent",
+    "description": "Your brand embodies optimism, simplicity, and purity, offering reassurance, hope, and a sense of goodness.",
+    "image": "/archetypes/innocent.svg"
+  },
+  {
+    "key": "outlaw",
+    "name": "Outlaw",
+    "description": "Your brand challenges the status quo, breaking rules and conventions to spark change and bold transformation.",
+    "image": "/archetypes/outlaw.svg"
+  }
+]
